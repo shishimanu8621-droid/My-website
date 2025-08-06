@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nav Bar of Ultra Edit</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        /* box-sizing: border-box; */
+    }
+    body{font-family: Arial, Helvetica, sans-serif;}
+    nav{
+        align-items: center;
+        justify-content: space-between;
+        font-size: 20px;
+        box-shadow: 0px 3px 5px rgb(197, 140, 151);
+        display: flex;
+    }
+    ul{
+        list-style-type:none;
+        display: flex;
+        padding-left: 100px;
+    
+    }
+    .logo{
+display: flex;
+align-items: center;
+gap: 15px;
+font-size: 15px;
+padding: 50px;
+    }
+
+.logo img{
+    height: 55px;
+    width: 80px;
+    padding-left: 100px;
+    padding-top: 15px;
+    
+}
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+.menu li{
+    position: relative;
+    cursor: all-scroll;
+}
+.menu li a{
+    text-decoration: none;
+    display: block;
+    color: rgb(216, 10, 10);
+    padding: 15px;
+
+}
+.menu li:hover a{
+    color: blue;
+}
+  .dropdown{
+    display: none;
+    position: absolute;
+    /* z-index: 1000; */
+    top: 100%;
+    left: 0;
+  }
+  .dropdown a{
+    padding: 10px 15px;
+    white-space: nowrap;
+  }
+  .menu li:hover .dropdown{
+    display: block;
+  }
+</style>
+
+<body>
+
+
+
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="main.png" id="logo">
+               <h1> <strong>Ultraedit</strong><br></h1>
+                <small>By Embarco</small>
+            </div>
+            <ul class="menu">
+                <li>
+                    <a href="#">Products▼</a>
+                    <div class="dropdown">
+                        <a href="#">Tools & Free Trials</a>
+                        <a href="#">Ultraedit Enterprise</a>
+                        <a href="#">Ultraedit Core</a>
+                        
+                        </div>
+</li>
+                                           
+               
+            
+                <li>
+                <a href="#">Pricing▼</a>
+                <div class="dropdown">
+                    <a href="#">Buy Now</a>
+                    <a href="#">Get quote</a>
+                    <a href="#">For students and educators</a>
+                    </div>
+                    </li>
+                
+                <li>
+                    <a href="#">Resources▼</a>
+                    <div class="dropdown">
+<a href="#">Extra Downloads</a>
+                    <a href="#">Wiki Documentation</a>
+                    </div>
+
+                </li>
+                <li>
+                    <a href="#">Our Company▼</a>
+                    <div class="dropdown">
+                    <a href="#">About US</a>
+                    <a href="#">Help</a>
+                </li>
+</div>
+
+
+
+            </ul>
+
+
+            
+        </nav>
+    </header>
+</body>
+
+</html>
